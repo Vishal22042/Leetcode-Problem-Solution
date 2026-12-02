@@ -128,6 +128,7 @@ Here is the comprehensive list of problems I have solved, organized automaticall
 | [Length of Last Word](./58-length-of-last-word) | <img src='https://img.shields.io/badge/Easy-brightgreen?style=flat-square' alt='Easy'> | [length-of-last-word.java](./58-length-of-last-word/length-of-last-word.java) |
 | [Permutation Sequence](./60-permutation-sequence) | <img src='https://img.shields.io/badge/Hard-red?style=flat-square' alt='Hard'> | [permutation-sequence.java](./60-permutation-sequence/permutation-sequence.java) |
 | [Rotate List](./61-rotate-list) | <img src='https://img.shields.io/badge/Medium-orange?style=flat-square' alt='Medium'> | [rotate-list.java](./61-rotate-list/rotate-list.java) |
+| [Valid Number](./65-valid-number) | <img src='https://img.shields.io/badge/Hard-red?style=flat-square' alt='Hard'> | [valid-number.java](./65-valid-number/valid-number.java) |
 | [Plus One](./66-plus-one) | <img src='https://img.shields.io/badge/Easy-brightgreen?style=flat-square' alt='Easy'> | [plus-one.java](./66-plus-one/plus-one.java) |
 | [Climbing Stairs](./70-climbing-stairs) | <img src='https://img.shields.io/badge/Easy-brightgreen?style=flat-square' alt='Easy'> | [climbing-stairs.java](./70-climbing-stairs/climbing-stairs.java) |
 | [Edit Distance](./72-edit-distance) | <img src='https://img.shields.io/badge/Medium-orange?style=flat-square' alt='Medium'> | [edit-distance.java](./72-edit-distance/edit-distance.java) |
