@@ -164,6 +164,7 @@ Here is the comprehensive list of problems I have solved, organized automaticall
 | [Candy](./135-candy) | <img src='https://img.shields.io/badge/Hard-red?style=flat-square' alt='Hard'> | [candy.java](./135-candy/candy.java) |
 | [Linked List Cycle](./141-linked-list-cycle) | <img src='https://img.shields.io/badge/Easy-brightgreen?style=flat-square' alt='Easy'> | [linked-list-cycle.java](./141-linked-list-cycle/linked-list-cycle.java) |
 | [Reorder List](./143-reorder-list) | <img src='https://img.shields.io/badge/Medium-orange?style=flat-square' alt='Medium'> | [reorder-list.java](./143-reorder-list/reorder-list.java) |
+| [Sort List](./148-sort-list) | <img src='https://img.shields.io/badge/Medium-orange?style=flat-square' alt='Medium'> | [sort-list.java](./148-sort-list/sort-list.java) |
 | [Intersection of Two Linked Lists](./160-intersection-of-two-linked-lists) | <img src='https://img.shields.io/badge/Easy-brightgreen?style=flat-square' alt='Easy'> | [intersection-of-two-linked-lists.java](./160-intersection-of-two-linked-lists/intersection-of-two-linked-lists.java) |
 | [Majority Element](./169-majority-element) | <img src='https://img.shields.io/badge/Easy-brightgreen?style=flat-square' alt='Easy'> | [majority-element.java](./169-majority-element/majority-element.java) |
 | [Factorial Trailing Zeroes](./172-factorial-trailing-zeroes) | <img src='https://img.shields.io/badge/Medium-orange?style=flat-square' alt='Medium'> | [factorial-trailing-zeroes.java](./172-factorial-trailing-zeroes/factorial-trailing-zeroes.java) |
