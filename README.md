@@ -181,6 +181,7 @@ Here is the comprehensive list of problems I have solved, organized automaticall
 | [Palindrome Linked List](./234-palindrome-linked-list) | <img src='https://img.shields.io/badge/Easy-brightgreen?style=flat-square' alt='Easy'> | [palindrome-linked-list.java](./234-palindrome-linked-list/palindrome-linked-list.java) |
 | [Valid Anagram](./242-valid-anagram) | <img src='https://img.shields.io/badge/Easy-brightgreen?style=flat-square' alt='Easy'> | [valid-anagram.java](./242-valid-anagram/valid-anagram.java) |
 | [Move Zeroes](./283-move-zeroes) | <img src='https://img.shields.io/badge/Easy-brightgreen?style=flat-square' alt='Easy'> | [move-zeroes.java](./283-move-zeroes/move-zeroes.java) |
+| [Bulb Switcher](./319-bulb-switcher) | <img src='https://img.shields.io/badge/Medium-orange?style=flat-square' alt='Medium'> | [bulb-switcher.java](./319-bulb-switcher/bulb-switcher.java) |
 | [Ransom Note](./383-ransom-note) | <img src='https://img.shields.io/badge/Easy-brightgreen?style=flat-square' alt='Easy'> | [ransom-note.java](./383-ransom-note/ransom-note.java) |
 | [First Unique Character in a String](./387-first-unique-character-in-a-string) | <img src='https://img.shields.io/badge/Easy-brightgreen?style=flat-square' alt='Easy'> | [first-unique-character-in-a-string.java](./387-first-unique-character-in-a-string/first-unique-character-in-a-string.java) |
 | [Remove K Digits](./402-remove-k-digits) | <img src='https://img.shields.io/badge/Medium-orange?style=flat-square' alt='Medium'> | [remove-k-digits.java](./402-remove-k-digits/remove-k-digits.java) |
